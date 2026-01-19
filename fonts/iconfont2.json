@@ -1,0 +1,65 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "499405",
+      "name": "超导-我的二维码",
+      "font_class": "chaodaowodeerweima",
+      "unicode": "e64e",
+      "unicode_decimal": 58958
+    },
+    {
+      "icon_id": "599908",
+      "name": "朋友圈",
+      "font_class": "pengyouquan",
+      "unicode": "e669",
+      "unicode_decimal": 58985
+    },
+    {
+      "icon_id": "1330571",
+      "name": "微博",
+      "font_class": "weibo",
+      "unicode": "e73c",
+      "unicode_decimal": 59196
+    },
+    {
+      "icon_id": "1802310",
+      "name": "QQ好友",
+      "font_class": "qqhaoyou",
+      "unicode": "e505",
+      "unicode_decimal": 58629
+    },
+    {
+      "icon_id": "2767586",
+      "name": "qq空间",
+      "font_class": "qqzone",
+      "unicode": "e622",
+      "unicode_decimal": 58914
+    },
+    {
+      "icon_id": "18713411",
+      "name": "复制链接",
+      "font_class": "fuzhilianjie",
+      "unicode": "e607",
+      "unicode_decimal": 58887
+    },
+    {
+      "icon_id": "27149871",
+      "name": "微信好友",
+      "font_class": "weixinhaoyou",
+      "unicode": "e64c",
+      "unicode_decimal": 58956
+    },
+    {
+      "icon_id": "39136394",
+      "name": "私信好友",
+      "font_class": "sixinhaoyou",
+      "unicode": "e63f",
+      "unicode_decimal": 58943
+    }
+  ]
+}

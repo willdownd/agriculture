@@ -1,0 +1,16 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "11319440",
+      "name": "微信好友",
+      "font_class": "weixinhaoyou",
+      "unicode": "e733",
+      "unicode_decimal": 59187
+    }
+  ]
+}

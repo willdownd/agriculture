@@ -1,0 +1,79 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "338295",
+      "name": "我的收藏",
+      "font_class": "wodeshoucang",
+      "unicode": "e629",
+      "unicode_decimal": 58921
+    },
+    {
+      "icon_id": "577402",
+      "name": "向右1",
+      "font_class": "xiangyou1",
+      "unicode": "e775",
+      "unicode_decimal": 59253
+    },
+    {
+      "icon_id": "924689",
+      "name": "关于我们",
+      "font_class": "guanyuwomen",
+      "unicode": "e612",
+      "unicode_decimal": 58898
+    },
+    {
+      "icon_id": "1120959",
+      "name": "爱心",
+      "font_class": "aixin",
+      "unicode": "e617",
+      "unicode_decimal": 58903
+    },
+    {
+      "icon_id": "1240510",
+      "name": "意见反馈",
+      "font_class": "yijianfankui",
+      "unicode": "e616",
+      "unicode_decimal": 58902
+    },
+    {
+      "icon_id": "6684366",
+      "name": "浏览记录",
+      "font_class": "liulanjilu",
+      "unicode": "e681",
+      "unicode_decimal": 59009
+    },
+    {
+      "icon_id": "9743021",
+      "name": "浏览记录",
+      "font_class": "liulanjilu1",
+      "unicode": "e67e",
+      "unicode_decimal": 59006
+    },
+    {
+      "icon_id": "15344301",
+      "name": "浏览记录",
+      "font_class": "liulanjilu2",
+      "unicode": "e669",
+      "unicode_decimal": 58985
+    },
+    {
+      "icon_id": "16197978",
+      "name": "版本信息",
+      "font_class": "banbenxinxi",
+      "unicode": "e690",
+      "unicode_decimal": 59024
+    },
+    {
+      "icon_id": "25964463",
+      "name": "星球",
+      "font_class": "xingqiu",
+      "unicode": "e666",
+      "unicode_decimal": 58982
+    }
+  ]
+}
